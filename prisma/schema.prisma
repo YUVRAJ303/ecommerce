@@ -149,10 +149,13 @@ model Order {
   shippingZip     String
   shippingCountry String        @default("India")
   
-  // Payment details
-  paymentMethod   String?
-  paymentStatus   PaymentStatus @default(PENDING)
-  paidAt          DateTime?
+  //  Payment details
+  paymentMethod     String?
+  paymentStatus     PaymentStatus @default(PENDING)
+  razorpayOrderId   String?       @unique
+  razorpayPaymentId String?
+  razorpaySignature String?
+  paidAt            DateTime?
   
   // Tracking
   trackingNumber  String?
@@ -209,6 +212,8 @@ model Contact {
   @@index([email])
   @@index([createdAt])
 }
+
+
 
 enum Role {
   ADMIN
