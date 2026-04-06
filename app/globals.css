@@ -295,3 +295,13 @@ img {
 .next-image-wrapper {
   max-width: 100%;
 }
+
+/* Sabse neeche add karo */
+*::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

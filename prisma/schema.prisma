@@ -101,13 +101,13 @@ model Product {
   @@index([sku])
 }
 
-// ✅ REMEDY PRODUCTS MODEL (CORRECTED)
+// ✅ REMEDY PRODUCTS MODEL
 model Remedy {
   id          String        @id @default(uuid())
   title       String
   description String
   category    String
-  ailment     String        // ✅ REQUIRED FIELD
+  ailment     String
   price       Int
   oldPrice    Int?
   stock       Int           @default(0)

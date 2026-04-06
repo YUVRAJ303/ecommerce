@@ -530,4 +530,4 @@ export default function Navbar() {
       <CartDrawer open={cartOpen} onClose={() => setCartOpen(false)} />
     </>
   );
-}
+} 

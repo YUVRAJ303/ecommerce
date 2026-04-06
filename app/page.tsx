@@ -8,7 +8,6 @@ import WhyChooseUs from "@/components/WhyChooseUs";
 import BestSellers from "@/components/BestSellers";
 import HomePopup from "@/components/HomePopup";
 import JoinComm from "@/components/JoinCommunity";
-import WhatsAppFloating from "@/components/FloatingWhatsApp";
 import ReviewsFloating from "@/components/ReviewsFloating";
 
 export default function HomePage() {
@@ -26,7 +25,6 @@ export default function HomePage() {
       <Footer />
 
       {/* Floating Buttons */}
-      <WhatsAppFloating />
       <ReviewsFloating />
     </main>
   );

@@ -5,6 +5,7 @@ import { CartProvider } from "./providers/CartProvider";
 import { SessionProvider } from "./providers/SessionProvider";
 import { Toaster } from "react-hot-toast";
 import Navbar from "@/components/Navbar";
+import FloatingRazorpay from "@/components/FloatingRazorpay";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -31,13 +32,13 @@ export default function RootLayout({
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         <SessionProvider>
           <CartProvider>
-            {/* ✅ NAVBAR ISOLATED */}
-            
-
             {/* ✅ PAGE CONTENT */}
             <main className="relative z-0">
               {children}
             </main>
+
+            {/* ✅ FLOATING RAZORPAY BUTTON */}
+            <FloatingRazorpay />
 
             <Toaster
               position="top-right"
